@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.8"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_apartment" />
+
+    <ImageView
+        android:id="@+id/ivHome"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_margin="24dp"
+        android:src="@drawable/ic_home"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_top_toTopOf="parent"
+        app:tint="#000000" />
+
+    <TextView
+        android:id="@+id/tvBrand"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="RentEase"
+        android:textColor="#000000"
+        android:textSize="22sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Available Units"
+        android:textColor="#000000"
+        android:textSize="38sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvBrand" />
+
+    <TextView
+        android:id="@+id/tvFloor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Floor 1"
+        android:textColor="#000000"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle" />
+
+    <GridLayout
+        android:id="@+id/roomGrid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:columnCount="4"
+        android:rowCount="3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvFloor">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRoom301"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_room_white"
+            android:text="Room\n301"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:textSize="14sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRoom302"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_room_yellow"
+            android:text="Room\n302"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:textSize="14sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRoom303"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_room_outline"
+            android:text="Room\n303"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:textSize="14sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRoom304"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_room_outline"
+            android:text="Room\n304"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:textSize="14sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRoom305"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_room_outline"
+            android:text="Room\n305"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:textSize="14sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRoom306"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_room_outline"
+            android:text="Room\n306"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:textSize="14sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRoom307"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_room_outline"
+            android:text="Room\n307"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:textSize="14sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRoom308"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_room_outline"
+            android:text="Room\n308"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:textSize="14sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRoom309"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_room_outline"
+            android:text="Room\n309"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:textSize="14sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRoom310"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_room_outline"
+            android:text="Room\n310"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:textSize="14sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRoom311"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_room_outline"
+            android:text="Room\n311"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:textSize="14sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnRoom312"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:layout_margin="6dp"
+            android:background="@drawable/bg_room_outline"
+            android:text="Room\n312"
+            android:textAllCaps="false"
+            android:textColor="#000000"
+            android:textSize="14sp" />
+    </GridLayout>
+
+    <Button
+        android:id="@+id/btnFloor2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="24dp"
+        android:layout_marginBottom="8dp"
+        android:backgroundTint="#FFFF00"
+        android:text="Floor 3"
+        android:textAllCaps="false"
+        android:textColor="#000000"
+        app:cornerRadius="24dp"
+        app:layout_constraintBottom_toTopOf="@+id/tvOccupant"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/btnFloor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:backgroundTint="#FFFF00"
+        android:text="Floor 2"
+        android:textAllCaps="false"
+        android:textColor="#000000"
+        app:cornerRadius="24dp"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="513dp" />
+
+    <TextView
+        android:id="@+id/tvOccupant"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Occupant for 2-3"
+        android:textColor="#FFFFFF"
+        app:layout_constraintBottom_toTopOf="@+id/cardGroup"
+        app:layout_constraintEnd_toEndOf="@id/btnFloor2" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardGroup"
+        android:layout_width="55dp"
+        android:layout_height="55dp"
+        android:layout_marginBottom="24dp"
+        app:cardBackgroundColor="#55000000"
+        app:cardCornerRadius="12dp"
+        app:layout_constraintBottom_toTopOf="@+id/tvLogout"
+        app:layout_constraintEnd_toEndOf="@id/tvOccupant">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="12dp"
+            android:src="@drawable/ic_group"
+            app:tint="#FFFFFF" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <TextView
+        android:id="@+id/tvLogout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:text="Logout"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
